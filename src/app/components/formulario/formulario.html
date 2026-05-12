@@ -1,0 +1,84 @@
+<app-navbar></app-navbar>
+
+<div class="container mt-5">
+
+  <div class="card p-4 shadow">
+
+    <h2 class="mb-4">
+      Formulario Inscripción
+    </h2>
+
+    <form [formGroup]="formulario">
+
+      <!-- NOMBRE -->
+
+      <input
+        type="text"
+        class="form-control mb-2"
+        placeholder="Nombre"
+        formControlName="nombre"
+      >
+
+      <div
+        class="text-danger mb-3"
+        *ngIf="formulario.get('nombre')?.invalid &&
+               formulario.get('nombre')?.touched"
+      >
+        El nombre es obligatorio
+      </div>
+
+      <!-- RUTINA -->
+
+      <select
+        class="form-control mb-2"
+        formControlName="rutina"
+      >
+
+        <option value="">
+          Seleccione rutina
+        </option>
+
+        <option>Pierna</option>
+
+        <option>Pecho</option>
+
+        <option>Cardio</option>
+
+      </select>
+
+      <div
+        class="text-danger mb-3"
+        *ngIf="formulario.get('rutina')?.invalid &&
+               formulario.get('rutina')?.touched"
+      >
+        La rutina es obligatoria
+      </div>
+
+      <!-- HORARIO -->
+
+      <input
+        type="time"
+        class="form-control mb-2"
+        formControlName="horario"
+      >
+
+      <div
+        class="text-danger mb-3"
+        *ngIf="formulario.get('horario')?.invalid &&
+               formulario.get('horario')?.touched"
+      >
+        El horario es obligatorio
+      </div>
+
+      <button
+        class="btn btn-dark w-100"
+        (click)="guardar()"
+      >
+        Guardar
+      </button>
+
+    </form>
+
+  </div>
+
+</div>

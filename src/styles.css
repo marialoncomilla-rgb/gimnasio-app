@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap');
+
+body{
+  font-family: 'Montserrat', sans-serif;
+  background: radial-gradient(circle at top, #0d0d0d, #000);
+  min-height: 100vh;
+  color: white;
+}
+
+/* TITULOS */
+h1, h2{
+  color: #ff2e2e;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-shadow: 0 0 8px rgba(255,46,46,0.5);
+}
+
+/* CARDS UNIFORME */
+.card{
+  background: #1a1a1a;
+  border: 1px solid #ff2e2e;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255,46,46,0.2);
+}
+
+/* BOTONES */
+.btn-dark{
+  background: #ff2e2e;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.btn-dark:hover{
+  background: #cc0000;
+  transform: scale(1.05);
+}
+
+/* INPUTS */
+input, select{
+  background: #111 !important;
+  border: 1px solid #333 !important;
+  color: white !important;
+  border-radius: 10px !important;
+}
+
+/* NAVBAR */
+.navbar{
+  background: #000 !important;
+  border-bottom: 2px solid #ff2e2e;
+}
+
+.navbar a{
+  color: white !important;
+}
+
+.navbar a:hover{
+  color: #ff2e2e !important;
+}
+
+/* TABLAS */
+table{
+  background: #1a1a1a !important;
+  color: white;
+}
+
+th{
+  color: #ff2e2e;
+}

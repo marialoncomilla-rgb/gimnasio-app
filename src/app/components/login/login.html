@@ -1,0 +1,36 @@
+<div class="login-container">
+
+  <div class="card login-card p-4">
+
+    <h2 class="text-center mb-4">
+      Gym Login
+    </h2>
+
+    <input
+      type="text"
+      class="form-control mb-3"
+      placeholder="Usuario"
+      [(ngModel)]="usuario"
+    >
+
+    <input
+      type="password"
+      class="form-control mb-3"
+      placeholder="Contraseña"
+      [(ngModel)]="password"
+    >
+
+    <button
+      class="btn btn-dark w-100"
+      (click)="ingresar()"
+    >
+      Entrar
+    </button>
+
+    <div class="text-danger mt-3 text-center" *ngIf="mensaje">
+      {{ mensaje }}
+    </div>
+
+  </div>
+
+</div>
